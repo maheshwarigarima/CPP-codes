@@ -16,11 +16,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/0001-two-sum) |
 | [0347-top-k-frequent-elements](https://github.com/maheshwarigarima/CPP-codes/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sorting
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/maheshwarigarima/CPP-codes/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Dynamic Programming
 |  |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/maheshwarigarima/CPP-codes/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Enumeration
 |  |
@@ -59,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
 ## Queue
 |  |
 | ------- |
