@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/0001-two-sum) |
 | [0347-top-k-frequent-elements](https://github.com/maheshwarigarima/CPP-codes/tree/master/0347-top-k-frequent-elements) |
 | [0766-toeplitz-matrix](https://github.com/maheshwarigarima/CPP-codes/tree/master/0766-toeplitz-matrix) |
+| [0977-squares-of-a-sorted-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/0977-squares-of-a-sorted-array) |
 | [2460-apply-operations-to-an-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/2460-apply-operations-to-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Hash Table
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/maheshwarigarima/CPP-codes/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
+| [0977-squares-of-a-sorted-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/0977-squares-of-a-sorted-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Dynamic Programming
 |  |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/0977-squares-of-a-sorted-array) |
 | [2460-apply-operations-to-an-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/2460-apply-operations-to-an-array) |
 ## Simulation
 |  |
