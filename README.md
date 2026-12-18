@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
+| [0402-remove-k-digits](https://github.com/maheshwarigarima/CPP-codes/tree/master/0402-remove-k-digits) |
 ## Queue
 |  |
 | ------- |
@@ -80,4 +81,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2460-apply-operations-to-an-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/2460-apply-operations-to-an-array) |
+## Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/maheshwarigarima/CPP-codes/tree/master/0402-remove-k-digits) |
+## Greedy
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/maheshwarigarima/CPP-codes/tree/master/0402-remove-k-digits) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/maheshwarigarima/CPP-codes/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
