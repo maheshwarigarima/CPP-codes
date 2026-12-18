@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/maheshwarigarima/CPP-codes/tree/master/0402-remove-k-digits) |
+| [0415-add-strings](https://github.com/maheshwarigarima/CPP-codes/tree/master/0415-add-strings) |
 ## Queue
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/maheshwarigarima/CPP-codes/tree/master/0415-add-strings) |
 | [2460-apply-operations-to-an-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/2460-apply-operations-to-an-array) |
 ## Stack
 |  |
@@ -104,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/maheshwarigarima/CPP-codes/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+## Math
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/maheshwarigarima/CPP-codes/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
