@@ -7,9 +7,7 @@ public:
             ans = ans  + words[i];
             i++;
         }
-        if(ans != s){
- return false;
-        }
-        return true;
+       
+        return s == ans;
     }
 };
