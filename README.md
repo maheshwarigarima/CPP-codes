@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/maheshwarigarima/CPP-codes/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/maheshwarigarima/CPP-codes/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3842-toggle-light-bulbs](https://github.com/maheshwarigarima/CPP-codes/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2465-number-of-distinct-averages](https://github.com/maheshwarigarima/CPP-codes/tree/master/2465-number-of-distinct-averages) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/maheshwarigarima/CPP-codes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/maheshwarigarima/CPP-codes/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/maheshwarigarima/CPP-codes/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/maheshwarigarima/CPP-codes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/maheshwarigarima/CPP-codes/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0415-add-strings](https://github.com/maheshwarigarima/CPP-codes/tree/master/0415-add-strings) |
 | [2460-apply-operations-to-an-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/2460-apply-operations-to-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/maheshwarigarima/CPP-codes/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
