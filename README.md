@@ -132,6 +132,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/maheshwarigarima/CPP-codes/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/maheshwarigarima/CPP-codes/tree/master/0415-add-strings) |
 | [3894-traffic-signal-color](https://github.com/maheshwarigarima/CPP-codes/tree/master/3894-traffic-signal-color) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/maheshwarigarima/CPP-codes/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
