@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/2255-count-prefixes-of-a-given-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/maheshwarigarima/CPP-codes/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/maheshwarigarima/CPP-codes/tree/master/3894-traffic-signal-color) |
 ## Queue
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/maheshwarigarima/CPP-codes/tree/master/0415-add-strings) |
 | [2460-apply-operations-to-an-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/2460-apply-operations-to-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/maheshwarigarima/CPP-codes/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/maheshwarigarima/CPP-codes/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -131,4 +133,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/maheshwarigarima/CPP-codes/tree/master/0415-add-strings) |
+| [3894-traffic-signal-color](https://github.com/maheshwarigarima/CPP-codes/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
