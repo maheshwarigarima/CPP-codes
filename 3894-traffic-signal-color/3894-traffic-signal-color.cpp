@@ -1,19 +1,19 @@
 class Solution {
 public:
     string trafficSignal(int timer) {
-        string color = "Invalid";
+     
         if(timer == 0) {
 
-            color = "Green";
+          return "Green";
         }
         if(timer == 30) {
 
-            color = "Orange";
+           return "Orange";
         }
         if(timer > 30 && timer <=90) {
 
-            color = "Red";
+           return "Red";
         }
-        return color;
+        return "Invalid";
     }
 };
