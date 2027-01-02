@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/maheshwarigarima/CPP-codes/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
+| [1796-second-largest-digit-in-a-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2465-number-of-distinct-averages](https://github.com/maheshwarigarima/CPP-codes/tree/master/2465-number-of-distinct-averages) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/maheshwarigarima/CPP-codes/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/maheshwarigarima/CPP-codes/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/maheshwarigarima/CPP-codes/tree/master/0402-remove-k-digits) |
 | [0415-add-strings](https://github.com/maheshwarigarima/CPP-codes/tree/master/0415-add-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/maheshwarigarima/CPP-codes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/maheshwarigarima/CPP-codes/tree/master/2255-count-prefixes-of-a-given-string) |
